@@ -199,7 +199,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
+ME - [@Hujomen](https://t.me/hujomen)
 
 Project Link: [https://github.com/Hujoman/pubmed-rag-assistant](https://github.com/Hujoman/pubmed-rag-assistant)
 
@@ -209,11 +209,4 @@ Project Link: [https://github.com/Hujoman/pubmed-rag-assistant](https://github.c
 
 ## 📸 Screenshots
 
-### Main Interface
-![Main Interface](screenshots/rag1.png)
-
-### English Query Example
-![English Query](screenshots/rag2.png)
-
-### Russian Query Example
-![Russian Query](screenshots/rag3.png)
+See screenshots in the [screenshots/](screenshots/) folder or [try the live demo](https://hujoman-pubmed-rag-demo.hf.space)!
