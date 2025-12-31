@@ -1,0 +1,45 @@
+# API ключи - НИКОГДА не загружать в GitHub!
+.env
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Данные
+#data/raw/
+#data/processed/
+#data/pubmed_articles/*.json
+*.db
+*.sqlite
+
+# ChromaDB
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
